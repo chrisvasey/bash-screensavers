@@ -1,0 +1,6 @@
+name="bat"
+tagline="Bats flying at you in the night"
+description="Multiple bats flying toward you from the darkness, growing larger as they approach"
+authors="Claude"
+license="MIT"
+settings=""
